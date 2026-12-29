@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "bin": "firmware-v4.bin",
-  "sha256": "8435e19c61ab3fc42cf67c5cff65592459c4e52c72269f16a9cc835492f47dcb",
-  "sig": "EgnK4I5P9ucinuKMfkKvOEhf6i6YwG7RuiyEj0Vsx28xFt8k1DApuBD8akGp7qkhGWsWq99ffvzgWsvTApuBUP58RdH8xs5UkiVplipt2BB/1eChR/QnRTzeeaf1Wti45eSS7SD/Ox4924SXsGIH+77mTRwY7k/VRlHQucr0NQc+pkw1NrBX3B3yI2X6ykmCErNNpt0xU+LMfbnXpjqFsr3feTR1k0y9veqSviwt8ugfatpI1v0tF1CF2pu1wBvk6W2PflsVIcJfDw/29/LsSF7BIQ9Jamf5540gextFjwxG5ttAJNOyrtXN4z2lHAFfkmkEMyk27Hssv7AfVUPLMw=="
+  "version": 5,
+  "bin": "firmware-v5.bin",
+  "sha256": "71ec0d1e23e4f4ef1d6f63aa248263907a14965870755073b059566694357c9c",
+  "sig": "IQA4EKRe9c7Q80P4CoOr7GOZFNCiKLcyJxVY8d5KcGmTh0cDOU+yy/1IwJaXhyh+vVkxEywilQGen0UD9Cwib4UTMtKt8iScKzsjWU4deJGNLc5cE2vy2Ik6Hs34oCGYl2/O+7+a4aWjLu59ThLp8/NSbCZ2eP5RmtorNhQZQ/A7Y2HoPiiyEyrfigyC5pIUnEBCOWhkcNqFCQUNGMGZTcAZ7JPDSdrlAgsIw5ltjP9RMlvXWwEiUyyPr7jRotshb5OaTaivCF7c1PF/3tyts8NwyaogeyCaW2OdRSkxzCpMBvzQ8xRH7gS/NzD14uTd9wXI+LHaKH74hbtmRFTwGA=="
 }
